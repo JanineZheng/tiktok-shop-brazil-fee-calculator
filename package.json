@@ -1,0 +1,20 @@
+{
+  "name": "tiktok-shop-brazil-fee-calculator",
+  "version": "1.0.0",
+  "description": "Zero-dependency TypeScript calculator for TikTok Shop Brazil 2027 standard fees (< R$50: 10%+R$4, >= R$50: 6%+R$6) and the R$50 SFP cap.",
+  "type": "module",
+  "main": "index.ts",
+  "homepage": "https://ailingtu.com/pt/tools/tiktok-shop-profit-calculator",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/JanineZheng/tiktok-shop-brazil-fee-calculator.git"
+  },
+  "keywords": [
+    "tiktok-shop",
+    "tiktok-shop-brasil",
+    "ecommerce-brasil",
+    "profit-calculator",
+    "sfp"
+  ],
+  "license": "MIT"
+}
